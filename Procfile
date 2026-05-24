@@ -1,0 +1,1 @@
+web: java -jar sky-server/target/sky-server-*.jar
